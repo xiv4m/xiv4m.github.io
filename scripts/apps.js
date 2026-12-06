@@ -656,6 +656,20 @@ function initPrivacyPolicyPage() {
               </ul>
             `
             : ''}
+          ${Array.isArray(sec.links) && sec.links.length > 0
+            ? `
+              <ul class="policy-bullet-list">
+                ${sec.links.map(link => `
+                  <li>
+                    <a href="${escapeHtml(link.href)}" target="_blank" rel="noopener noreferrer" class="policy-contact-link">
+                      <span>${escapeHtml(link.label)}</span>
+                      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                  </li>
+                `).join('')}
+              </ul>
+            `
+            : ''}
           ${sec.id === 'contact-information' ? contactChannelsHtml : ''}
         </section>
       `).join('')
