@@ -201,7 +201,7 @@ function initDynamicAgeEngine() {
   const heroLive = document.getElementById('hero-live-age');
   const bdayEl = document.getElementById('birthday-countdown');
 
-  if (!XIV4M_CONFIG.birthDate) return;
+  if ((!heroLive && !bdayEl) || !XIV4M_CONFIG.birthDate) return;
 
   const birthDate = new Date(XIV4M_CONFIG.birthDate);
 
@@ -296,6 +296,8 @@ async function initMonkeytypeStats() {
   const bestWpm = document.getElementById('mt-best-wpm');
   const accuracy = document.getElementById('mt-accuracy');
   const completed = document.getElementById('mt-completed');
+
+  if (!bestWpm && !accuracy && !completed) return;
 
   const mt = XIV4M_CONFIG.monkeytype;
 

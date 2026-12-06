@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>SQRIX — QR Code Scanner &amp; Creator for Android | XIV4M</title>
+
+  <meta name="title" content="SQRIX — QR Code Scanner &amp; Creator for Android | XIV4M">
+  <meta name="description" content="SQRIX is an Android application designed to make scanning, creating, and managing QR codes simple and convenient. Features QR Scanner, Multiple QR Scanning, QR Code Creator, QR History, and QR Templates.">
+  <meta name="keywords" content="SQRIX, SQRIX App, SQRIX Android, QR Code Scanner, QR Code Creator, Multiple QR Scanning, QR History, QR Templates, XIV4M">
+  <meta name="author" content="Shivam Kumar (xiv4m)">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#ff003b">
+  <link rel="canonical" href="https://xiv4m.github.io/app/sqrix">
+  <link rel="icon" type="image/svg+xml" href="/assets/sqrix-icon.svg">
+  <link rel="apple-touch-icon" href="/assets/preview_frame.jpg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xiv4m.github.io/app/sqrix">
+  <meta property="og:site_name" content="XIV4M — Shivam Kumar">
+  <meta property="og:title" content="SQRIX — QR Code Scanner &amp; QR Code Creator for Android">
+  <meta property="og:description" content="SQRIX is an Android application designed to make scanning, creating, and managing QR codes simple and convenient.">
+  <meta property="og:image" content="https://xiv4m.github.io/assets/preview_frame.jpg">
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://xiv4m.github.io/app/sqrix">
+  <meta name="twitter:title" content="SQRIX — QR Code Scanner &amp; QR Code Creator for Android">
+  <meta name="twitter:description" content="SQRIX is an Android application designed to make scanning, creating, and managing QR codes simple and convenient.">
+  <meta name="twitter:image" content="https://xiv4m.github.io/assets/preview_frame.jpg">
+  <meta name="twitter:creator" content="@xiv4m">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SQRIX",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "description": "SQRIX is an Android application designed to make scanning, creating, and managing QR codes simple and convenient.",
+    "url": "https://xiv4m.github.io/app/sqrix",
+    "author": {
+      "@type": "Person",
+      "name": "Shivam Kumar",
+      "alternateName": "xiv4m",
+      "url": "https://xiv4m.github.io/"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="cyber-portfolio">
+
+  <div class="bg-stage">
+    <video id="bg-video" autoplay muted loop playsinline preload="auto">
+      <source src="/assets/background.mp4" type="video/mp4">
+    </video>
+    <div class="bg-overlay"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <canvas id="ambient-canvas"></canvas>
+
+  <header class="top-nav">
+    <div class="nav-container">
+      <a href="/" class="nav-brand">
+        <span class="brand-beacon"></span>
+        <span class="brand-handle">XIV4M</span>
+        <span class="brand-sep">/</span>
+        <span class="brand-sub">SHIVAM KUMAR</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="/#hero" class="nav-link">About</a>
+        <a href="/#education" class="nav-link">Education</a>
+        <a href="/#experience" class="nav-link">Experience</a>
+        <a href="/#skills" class="nav-link">Skills</a>
+        <a href="/#projects" class="nav-link">Projects</a>
+        <a href="/apps" class="nav-link active">Apps</a>
+        <a href="/#typing" class="nav-link">Typing</a>
+        <a href="/#music" class="nav-link">Audio</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="video-toggle-btn" class="nav-btn-pill" title="Toggle background video playback">
+          <i class="fa-solid fa-pause"></i> <span>VIDEO</span>
+        </button>
+        <a href="https://github.com/xiv4m" target="_blank" class="nav-btn-primary">
+          <i class="fa-brands fa-github"></i> <span>GITHUB</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-dock" aria-label="Mobile Navigation">
+    <a href="/#hero" class="dock-item"><i class="fa-solid fa-house"></i><span>Home</span></a>
+    <a href="/#education" class="dock-item"><i class="fa-solid fa-graduation-cap"></i><span>Edu</span></a>
+    <a href="/#experience" class="dock-item"><i class="fa-solid fa-briefcase"></i><span>Work</span></a>
+    <a href="/#projects" class="dock-item"><i class="fa-solid fa-code"></i><span>Projects</span></a>
+    <a href="/apps" class="dock-item active"><i class="fa-solid fa-mobile-screen-button"></i><span>Apps</span></a>
+    <a href="/#typing" class="dock-item"><i class="fa-solid fa-keyboard"></i><span>Type</span></a>
+    <a href="https://github.com/xiv4m" target="_blank" class="dock-item highlight"><i class="fa-brands fa-github"></i><span>Git</span></a>
+  </nav>
+
+  <main class="main-wrapper" id="app-detail-root" data-app-slug="sqrix">
+    <noscript>
+      <section class="content-section">
+        <div class="app-detail-hero-card">
+          <h1>SQRIX</h1>
+          <p><strong>Category:</strong> QR Code Scanner &amp; QR Code Creator (Android)</p>
+          <p>SQRIX is an Android application designed to make scanning, creating, and managing QR codes simple and convenient.</p>
+          <ul>
+            <li><strong>QR Scanner:</strong> Quickly scan QR codes.</li>
+            <li><strong>Multiple QR Scanning:</strong> Scan multiple QR codes in a convenient workflow.</li>
+            <li><strong>QR Code Creator:</strong> Generate your own QR codes.</li>
+            <li><strong>QR History:</strong> Save and revisit previously scanned QR codes.</li>
+            <li><strong>QR Templates:</strong> Create QR codes using different templates.</li>
+          </ul>
+          <a href="/apps" class="cta-button glass">Back to Apps</a>
+        </div>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-handle">XIV4M</span>
+        <span class="footer-sep">&bull;</span>
+        <span class="footer-name">SHIVAM KUMAR</span>
+      </div>
+      <div class="footer-info">
+        <span>Systems &bull; Security &bull; Sound</span>
+        <span>&bull;</span>
+        <span>Delhi, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/scripts/config.js"></script>
+  <script src="/scripts/script.js"></script>
+  <script src="/scripts/apps.js"></script>
+</body>
+</html>

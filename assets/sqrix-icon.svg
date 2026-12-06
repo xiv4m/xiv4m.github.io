@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="SQRIX App Icon">
+  <defs>
+    <linearGradient id="sqrix-bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171722" />
+      <stop offset="100%" stop-color="#08080d" />
+    </linearGradient>
+    <linearGradient id="sqrix-red" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff2a5a" />
+      <stop offset="100%" stop-color="#ff003b" />
+    </linearGradient>
+  </defs>
+
+  <!-- App squircle base -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#sqrix-bg)" />
+  <rect x="4.75" y="4.75" width="118.5" height="118.5" rx="27.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+
+  <!-- Subtle scanner reticle brackets -->
+  <path d="M22 36V25C22 23.3431 23.3431 22 25 22H36" stroke="url(#sqrix-red)" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M92 22H103C104.657 22 106 23.3431 106 25V36" stroke="url(#sqrix-red)" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M22 92V103C22 104.657 23.3431 106 25 106H36" stroke="url(#sqrix-red)" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M106 92V103C106 104.657 104.657 106 103 106H92" stroke="url(#sqrix-red)" stroke-width="3.2" stroke-linecap="round" />
+
+  <!-- Top-left QR finder pattern -->
+  <rect x="33" y="33" width="24" height="24" rx="5" stroke="#f8fafc" stroke-width="4.5" />
+  <rect x="41" y="41" width="8" height="8" rx="2" fill="url(#sqrix-red)" />
+
+  <!-- Top-right QR finder pattern -->
+  <rect x="71" y="33" width="24" height="24" rx="5" stroke="#f8fafc" stroke-width="4.5" />
+  <rect x="79" y="41" width="8" height="8" rx="2" fill="#f8fafc" />
+
+  <!-- Bottom-left QR finder pattern -->
+  <rect x="33" y="71" width="24" height="24" rx="5" stroke="#f8fafc" stroke-width="4.5" />
+  <rect x="41" y="79" width="8" height="8" rx="2" fill="#f8fafc" />
+
+  <!-- Bottom-right QR matrix modules -->
+  <rect x="70" y="70" width="9" height="9" rx="2.2" fill="#f8fafc" />
+  <rect x="86" y="70" width="9" height="9" rx="2.2" fill="url(#sqrix-red)" />
+  <rect x="78" y="78" width="9" height="9" rx="2.2" fill="#f8fafc" />
+  <rect x="70" y="86" width="9" height="9" rx="2.2" fill="#f8fafc" />
+  <rect x="86" y="86" width="9" height="9" rx="2.2" fill="#f8fafc" />
+
+  <!-- Crisp scan laser line -->
+  <rect x="24" y="62.5" width="80" height="3" rx="1.5" fill="url(#sqrix-red)" opacity="0.9" />
+</svg>
